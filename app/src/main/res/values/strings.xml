@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">টুনি (Tuni)</string>
+    <string name="brand_title">টুনি</string>
+    <string name="brand_subtitle">ভালোবাসার বাংলা ভয়েস সহকারী</string>
+    <string name="lock_button">লক</string>
+    <string name="menu_button">মেনু</string>
+    <string name="wake_tuni">টুনিকে জাগান</string>
+    <string name="listening_mute">শুনছে (চুপ)</string>
+    <string name="message_reader_btn">বার্তা ও ভয়েস পড়া</string>
+    <string name="tuni_eye_btn">টুনির চোখ</string>
+    <string name="voice_record_btn">ভয়েস রেকর্ড</string>
+    <string name="stop_record_btn">পাঠান</string>
+    <string name="mic_btn">টুনি / মাইক</string>
+    <string name="listening_label">শুনছে...</string>
+    <string name="keyboard_btn">লিখুন</string>
+    <string name="stop_speech_btn">থামান</string>
+    <string name="copy_text">লেখা কপি করুন</string>
+    <string name="copied_text">কপি হয়েছে</string>
+    <string name="close_label">বন্ধ করুন</string>
+    <string name="notification_listener_label">টুনি মেসেঞ্জার ও ইমু নক পাঠক</string>
+    <string name="ai_firebase_notice">জেমিনি এআই (Firebase AI Logic) সংযুক্ত রয়েছে।</string>
+</resources>

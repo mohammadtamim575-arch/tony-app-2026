@@ -1,0 +1,6 @@
+{
+  "name": "টুনি (Tuni)",
+  "description": "বাংলা ভয়েস ও এআই মোবাইল সহকারী 'টুনি' — কণ্ঠ নির্দেশে কল, মেসেজ, হোয়াটসঅ্যাপ, ইউটিউব, ম্যাপ, ক্যামেরা ভিশন, বার্তা পাঠক ও গান লেখার সুবিধা।",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
